@@ -1,0 +1,10 @@
+{
+  "name": "docker-build-pipeline",
+  "version": "1.0.0",
+  "description": "Docker CI/CD Pipeline",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "node test.js"
+  }
+}
